@@ -1,0 +1,36 @@
+# Gerçek projeler hiçbir zaman yüklenmez
+projelerim/*
+!projelerim/OKU.md
+
+# Çizim, model ve evrak dosyaları
+*.dwg
+*.dxf
+*.bak
+*.rvt
+*.rfa
+*.skp
+*.skb
+*.max
+*.blend*
+*.3dm
+*.ifc
+*.pdf
+*.xlsx
+*.xls
+*.docx
+*.jpg
+*.jpeg
+*.png
+*.heic
+
+# Anahtarlar ve sistem dosyaları
+.env
+.env.*
+.obsidian/
+.claude/settings.local.json
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Yedek dosyaları
+*.zip

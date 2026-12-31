@@ -1,0 +1,8 @@
+{
+  "permissions": { "allow": ["Bash(python araclar/defter.py:*)"] },
+  "hooks": {
+    "SessionStart": [{ "hooks": [{ "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/araclar/kanca.py\" basla" }] }],
+    "UserPromptSubmit": [{ "hooks": [{ "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/araclar/kanca.py\" soru" }] }],
+    "Stop": [{ "hooks": [{ "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/araclar/kanca.py\" bitir" }] }]
+  }
+}
